@@ -1,0 +1,12 @@
+# Python stuff
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py
+
+# Large Data & Models
+Trained_model_best_colab_tf/
+Test_Music/
+
+# OS generated files
+.DS_Store
+Thumbs.db
